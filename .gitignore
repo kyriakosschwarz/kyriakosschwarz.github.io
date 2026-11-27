@@ -6,3 +6,6 @@ _test-site-*
 .jekyll-cache
 *.code-workspace
 vendor
+
+# LaTeX CV lives in its own repo (kyriakosschwarz/tulipcv)
+tulipcv/
