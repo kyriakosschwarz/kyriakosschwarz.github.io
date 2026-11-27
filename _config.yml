@@ -7,8 +7,8 @@ version: 2
 
 # Personal info
 name: Kyriakos Schwarz
-title: Cheminformatics & AI Scientist
-description: Computational chemistry, data science, and software for drug discovery.
+title: AI & Code for Science
+description: AI, data pipelines, and scientific software for research — from molecules to medicine.
 og_image: images/Ibwwnh8n_400x400.jpg
 #email:
 # email_title: Email (Email title override)
@@ -51,14 +51,14 @@ about_profile_image: images/Ibwwnh8n_400x400.jpg
 about_content: | # this will include new lines to allow paragraphs
   Hej, I'm Kyriakos.
 
-  I build computational tools for drug discovery.
+  I build AI and software for science.
 
 about_terminal_lines:
   - "Hej, I'm Kyriakos."
-  - "I build computational tools for drug discovery."
+  - "I build AI and software for science."
 
 cv_content: |
-  I combine chemistry, biology, and computation to help bring better medicines to patients, focusing on <mark>cheminformatics</mark>, <mark>machine learning</mark>, and <mark>software engineering</mark>. I build scalable pipelines, predictive models, and scientist-friendly software for compound selection and reaction prediction.
+  I turn scientific data into models, pipelines, and software that accelerate research — focusing on <mark>machine learning</mark>, <mark>scientific software engineering</mark>, and <mark>data engineering</mark>. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.
 
   I hold a Ph.D. in <mark>Medical Artificial Intelligence</mark> from the <a href="https://www.uzh.ch/en.html">University of Zurich</a>, affiliated with the <a href="https://www.usz.ch/en/">University Hospital Zurich</a> and the <a href="https://ai.ethz.ch/">ETH AI Center</a>. I am currently a Postdoctoral Researcher with <a href="https://bsse.ethz.ch/">ETH Zurich (BSSE)</a> and <a href="https://www.roche.com/innovation/structure/rnd-locations/pharma-basel">Roche in Basel</a>.
 #  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
@@ -70,7 +70,7 @@ cv_content: |
 #    - Images ![alt text](/images/landscape-trees.jpg "Trees")
 
 content:
-  - title: Cheminformatics & Drug Discovery # Title for the section
+  - title: AI for Drug Discovery # Title for the section
     projects: true
     order: 100
     layout: list # Type of content section (list/text)
@@ -165,7 +165,7 @@ content:
             icon: fas fa-graduation-cap
             url: https://www.nature.com/articles/s41467-023-39160-7
         description: | # this will include new lines to allow paragraphs
-          Computational methods that have aimed to predict cancer driver lncRNA genes have thus far relied on scores that do not specifically reflect the <a href="https://en.wikipedia.org/wiki/Long_non-coding_RNA">lncRNA</a> biology. Therefore, Functional Impact scores, such as conservation scores or base pairing probabilties from RNA secondary structure can be included to improve those predictions. In this project I calculated lncRNA base pairing probabilities and correlated them with conservation scores to examine whether secondary structure is suggestive of gene function. Tools used for this project: <mark>Bash (awk, bedtools, bwtool, etc.)</mark>, <mark>Python (Snakemake)</mark>, <mark>R</mark>, <mark>RNAfold/RNAsnp</mark>
+          Computational methods that have aimed to predict cancer driver lncRNA genes have thus far relied on scores that do not specifically reflect the <a href="https://en.wikipedia.org/wiki/Long_non-coding_RNA">lncRNA</a> biology. Therefore, Functional Impact scores, such as conservation scores or base pairing probabilities from RNA secondary structure can be included to improve those predictions. In this project I calculated lncRNA base pairing probabilities and correlated them with conservation scores to examine whether secondary structure is suggestive of gene function. Tools used for this project: <mark>Bash (awk, bedtools, bwtool, etc.)</mark>, <mark>Python (Snakemake)</mark>, <mark>R</mark>, <mark>RNAfold/RNAsnp</mark>
 
           ![Trans mod](/images/rnafold.webp "RNA secondary structure")
       - layout: left
@@ -230,7 +230,7 @@ content:
 #            icon: fas fa-graduation-cap
 #            url: https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-021-04325-y
         description: | # this will include new lines to allow paragraphs
-          I empowered my team to transition from a in-house DWH solution to a scalable cloud solution, <mark>Azure Databricks</mark>. This enabled us to develop modern <mark>ETL</mark> piplines, and scalable Machine Learning applications.
+          I empowered my team to transition from an in-house DWH solution to a scalable cloud solution, <mark>Azure Databricks</mark>. This enabled us to develop modern <mark>ETL</mark> pipelines, and scalable Machine Learning applications.
 
           ![Databricks](/images/databricks.webp "Databricks")
 
@@ -314,9 +314,9 @@ content:
 #            icon: fas fa-graduation-cap
 #            url: https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-021-04325-y
         description: | # this will include new lines to allow paragraphs
-          In this project a video analysis algorithm was developed that utilizes basic computer vision principles. Based on pidgeon characteristics (shape, size, movement, etc.) their position is determined within a video input stream. Written in <mark>Python/OpenCV/QT</mark>. The video input can be opened in a <a href="https://www.qt.io/">QT</a> window and areas of interest (detection) can be selected (by drawing polygons). Within these areas the positions of detected pidgeons are reported.
+          In this project a video analysis algorithm was developed that utilizes basic computer vision principles. Based on pigeon characteristics (shape, size, movement, etc.) their position is determined within a video input stream. Written in <mark>Python/OpenCV/QT</mark>. The video input can be opened in a <a href="https://www.qt.io/">QT</a> window and areas of interest (detection) can be selected (by drawing polygons). Within these areas the positions of detected pigeons are reported.
 
-          ![Pidgeon Detection](/images/pigeon.webp "Pidgeon Detection")
+          ![Pigeon Detection](/images/pigeon.webp "Pigeon Detection")
       - layout: left
         border:   # Value of `weak` will display a weak border below this item. # Any
                       # other value (or no value) means no border will be displayed
@@ -348,25 +348,25 @@ content:
         sub_title: Postdoctoral Researcher - AI for Drug Discovery
         caption: "February 2025 - Present\nBasel, Switzerland"
         description: |
-          I work with medicinal chemistry and CADD teams on <mark>cheminformatics</mark> and <mark>AI for drug discovery</mark>, including reaction data curation, an ML-guided compound selection tool, and a curated building-block set.
+          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: curation of 15+ years of Roche ELN reaction data (including failed reactions), an ML-guided compound selection tool, and a curated building-block set — turning raw lab data into analysis-ready datasets and decision-support tools for project teams.
       - layout: left
         title: Luzerner Kantonalbank AG
         sub_title: Machine Learning Scientist
         caption: "February 2023 - December 2024\nLuzern, Switzerland"
         description: |
-          I built production ML models and data pipelines and helped move the team from an Oracle data warehouse to <mark>Databricks</mark> on Azure.
+          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and co-drove the migration from the on-premise Oracle data warehouse to Databricks — enabling the team to develop modern data pipelines and scalable ML applications.
       - layout: left
         title: University of Zurich
         sub_title: Machine Learning Scientist / Medical Researcher
         caption: "April 2019 - January 2023\nZurich, Switzerland"
         description: |
-          I built an explainable <mark>PyTorch</mark> Transformer for medication side-effect prediction and used UK Biobank data to study drug-disease relationships and drug synergy.
+          Developed explainable deep learning for pharmacotherapy: <mark>AttentionDDI</mark>, a <mark>PyTorch</mark> Transformer for drug–drug interaction prediction (BMC Bioinformatics, 2021), and DDoS, a graph neural network for drug-synergy prediction. Analyzed <mark>UK Biobank</mark> data from ~500,000 participants to study drug-prescription clusters and drug–disease relationships. Resulted in three first-author publications.
       - layout: left
         title: fastforward websolutions
         sub_title: Software Engineer
         caption: "February 2016 - July 2017\nBern, Switzerland"
         description: |
-          I built front-end applications with <mark>HTML/CSS/JS</mark>, extended <mark>Magnolia</mark> CMS in Java, and built REST/SOAP services.
+          Delivered professional websites and web applications for clients including Sympany, Pro Senectute, and SchweizMobil: front-end development (<mark>HTML/CSS/JS</mark>), <mark>Magnolia</mark> CMS extensions in Java, REST/SOAP service integration, and agile sprint planning.
   - title: Education
     order: 2
     layout: education
@@ -391,19 +391,19 @@ content:
     order: 3
     layout: text
     content: |
-      **Cheminformatics:** RDKit · CIx Pipelines · Reaction Prediction · Compound Logistics · Enumeration
+      **Machine Learning:** PyTorch · scikit-learn · Graph Neural Networks · Transformers/NLP · Explainable AI · Model Validation
 
-      **Machine Learning:** PyTorch · NLP · GNN · scikit-learn
+      **Software Engineering:** Python · R · Java · JavaScript · Git · Docker · Jenkins/CI-CD · Linux/Bash · Slurm (HPC)
 
-      **Data Pipelines:** SQL · dbt · Apache Spark · Hadoop · Snakemake
+      **Data Engineering & Cloud:** Azure Databricks · Apache Spark · dbt · SQL · Snakemake · ETL/ELT · Data Quality
 
-      **Software Development:** Python · Java · R · JavaScript
+      **Data Science:** pandas · NumPy · SciPy · statsmodels · RapidsAI
 
-      **High Performance Computing:** Slurm · Bash · Docker · Jenkins
+      **Scientific Domains:** Cheminformatics (RDKit, reaction data & pipelines, compound enumeration & selection) · Bioinformatics (genomics, RNA analysis, UK Biobank)
 
-      **Project Management:** Agile · Scrum · Jira · GitHub · GitLab
+      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling
   - title: Certifications
-    order: 7
+    order: 4
     layout: text
     content: |
       - [Databricks Data Analyst](https://www.databricks.com/learn/certification/data-analyst-associate)
@@ -412,7 +412,7 @@ content:
       - [Azure Cloud Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
       - [Neo4j Graph Data Science](https://graphacademy.neo4j.com/certifications/gds-certification)
   - title: Languages
-    order: 4
+    order: 5
     layout: text
     content: |
       - **German** <mark>C2</mark>
@@ -420,12 +420,12 @@ content:
       - **Greek** <mark>C2</mark>
       - **Spanish** <mark>A2</mark>
   - title: Interests
-    order: 0
+    order: 8
     layout: text
     content: |
       Away from the keyboard, you'll usually find me playing <mark>chess</mark> or keeping up with <mark>fitness</mark>. I also love <mark>playing with my two cats</mark>, who supervise all of the above, plus <mark>hiking</mark> and <mark>learning languages</mark>, because apparently three is not enough.
   - title: Publications
-    order: 5
+    order: 6
     layout: list
     content:
       - layout: top
@@ -464,7 +464,7 @@ content:
             icon: fas fa-graduation-cap
             url: https://www.nature.com/articles/s41467-023-39160-7
   - title: Awards
-    order: 6
+    order: 7
     layout: list
     content:
       - layout: top
