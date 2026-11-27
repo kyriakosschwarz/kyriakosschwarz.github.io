@@ -8,7 +8,7 @@ version: 2
 # Personal info
 name: Kyriakos Schwarz
 title: AI & Code for Science
-description: AI, data pipelines, and scientific software for research — from molecules to medicine.
+description: AI, data pipelines, and scientific software for research, from molecules to medicine.
 og_image: images/Ibwwnh8n_400x400.jpg
 #email:
 # email_title: Email (Email title override)
@@ -58,7 +58,7 @@ about_terminal_lines:
   - "I build AI and software for science."
 
 cv_content: |
-  I turn scientific data into models, pipelines, and software that accelerate research — focusing on <mark>machine learning</mark>, <mark>scientific software engineering</mark>, and <mark>data engineering</mark>. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.
+  I turn scientific data into models, pipelines, and software that accelerate research, focusing on <mark>machine learning</mark>, <mark>scientific software engineering</mark>, and <mark>data engineering</mark>. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.
 
   I hold a Ph.D. in <mark>Medical Artificial Intelligence</mark> from the <a href="https://www.uzh.ch/en.html">University of Zurich</a>, affiliated with the <a href="https://www.usz.ch/en/">University Hospital Zurich</a> and the <a href="https://ai.ethz.ch/">ETH AI Center</a>. I am currently a Postdoctoral Researcher with <a href="https://bsse.ethz.ch/">ETH Zurich (BSSE)</a> and <a href="https://www.roche.com/innovation/structure/rnd-locations/pharma-basel">Roche in Basel</a>.
 #  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
@@ -348,13 +348,13 @@ content:
         sub_title: Postdoctoral Researcher - AI for Drug Discovery
         caption: "February 2025 - Present\nBasel, Switzerland"
         description: |
-          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: curation of 15+ years of Roche ELN reaction data (including failed reactions), an ML-guided compound selection tool, and a curated building-block set — turning raw lab data into analysis-ready datasets and decision-support tools for project teams.
+          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: curation of 15+ years of Roche ELN reaction data (including failed reactions), an ML-guided compound selection tool, and a curated building-block set, turning raw lab data into analysis-ready datasets and decision-support tools for project teams.
       - layout: left
         title: Luzerner Kantonalbank AG
         sub_title: Machine Learning Scientist
         caption: "February 2023 - December 2024\nLuzern, Switzerland"
         description: |
-          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and co-drove the migration from the on-premise Oracle data warehouse to Databricks — enabling the team to develop modern data pipelines and scalable ML applications.
+          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and co-drove the migration from the on-premise Oracle data warehouse to Databricks, enabling the team to develop modern data pipelines and scalable ML applications.
       - layout: left
         title: University of Zurich
         sub_title: Machine Learning Scientist / Medical Researcher
