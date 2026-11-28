@@ -1,8 +1,10 @@
 /**
  * Client-side i18n for kyri.ch.
  * English is the server-rendered default; de/sv/da are applied by swapping
- * element text keyed on the normalized English source string, so untranslated
- * content (e.g. publication titles, cert names) is simply left untouched.
+ * element content keyed on the ORIGINAL English source string. The source
+ * string is snapshotted per element on first touch, so switching between
+ * languages is idempotent (always translating from the snapshot, not from
+ * whatever language is currently displayed).
  */
 (function () {
   var LANGS = [
@@ -15,8 +17,38 @@
   var dicts = {};
   var current = 'en';
 
+  // Snapshots of original content: element -> normalized English source text
+  var origText = new WeakMap();
+  var origLead = new WeakMap();
+  var origHtml = new WeakMap();
+
   function norm(s) {
     return (s || '').replace(/\s+/g, ' ').trim();
+  }
+
+  // querySelectorAll that also descends into <template> fragments (the
+  // project detail dialogs live there; document.querySelectorAll cannot
+  // see inside them).
+  function qsa(sel) {
+    var out = Array.prototype.slice.call(document.querySelectorAll(sel));
+    var tpls = document.querySelectorAll('template');
+    for (var i = 0; i < tpls.length; i++) {
+      var frag = tpls[i].content;
+      if (frag && frag.querySelectorAll) {
+        var inner = frag.querySelectorAll(sel);
+        for (var j = 0; j < inner.length; j++) out.push(inner[j]);
+      }
+    }
+    return out;
+  }
+
+  function sourceKey(el, store) {
+    var key = store.get(el);
+    if (key === undefined) {
+      key = norm(el.textContent);
+      store.set(el, key);
+    }
+    return key;
   }
 
   function fetchDict(lang) {
@@ -30,7 +62,7 @@
     });
   }
 
-  // Elements whose textContent is swapped (keyed on normalized source text)
+  // Elements whose textContent is swapped
   var TEXT_SELECTORS = [
     '.topbar-link',
     '.cv-tab span:last-child',
@@ -52,7 +84,7 @@
     '.project-hint'
   ];
 
-  // Elements whose innerHTML is swapped (keyed on normalized source text)
+  // Elements whose innerHTML is swapped
   var HTML_SELECTORS = [
     '.cv-panel-inner .col-md-12 > p',
     '.cv-panel-inner .col-md-12 > ul li',
@@ -65,22 +97,23 @@
   function applyStrings(dict) {
     var map = dict.strings || {};
     TEXT_SELECTORS.forEach(function (sel) {
-      var els = document.querySelectorAll(sel);
+      var els = qsa(sel);
       for (var i = 0; i < els.length; i++) {
-        var el = els[i];
-        var val = map[norm(el.textContent)];
-        if (typeof val === 'string' && val) el.textContent = val;
+        var key = sourceKey(els[i], origText);
+        var val = map[key];
+        if (typeof val === 'string' && val) els[i].textContent = val;
       }
     });
   }
 
   function applyLeadingTextNode(selector, map) {
-    var els = document.querySelectorAll(selector);
+    var els = qsa(selector);
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
       var first = el.firstChild;
       if (!first || first.nodeType !== 3) continue;
-      var val = map[norm(first.textContent)];
+      var key = sourceKey(el, origLead);
+      var val = map[key];
       if (typeof val === 'string' && val) first.textContent = val;
     }
   }
@@ -88,11 +121,12 @@
   function applyHtml(dict) {
     var map = dict.html || {};
     HTML_SELECTORS.forEach(function (sel) {
-      var els = document.querySelectorAll(sel);
+      var els = qsa(sel);
       for (var i = 0; i < els.length; i++) {
         var el = els[i];
         if (el.querySelector && el.querySelector('img')) continue;
-        var val = map[norm(el.textContent)];
+        var key = sourceKey(el, origHtml);
+        var val = map[key];
         if (typeof val === 'string' && val) el.innerHTML = val;
       }
     });
@@ -100,13 +134,14 @@
 
   function applyExcerpts(dict) {
     var map = dict.excerpts || {};
-    var cards = document.querySelectorAll('.project-card');
+    var cards = qsa('.project-card');
     for (var i = 0; i < cards.length; i++) {
       var card = cards[i];
       var title = card.querySelector('.project-card-title');
       var excerpt = card.querySelector('.project-card-excerpt');
       if (title && excerpt) {
-        var val = map[norm(title.textContent)];
+        var key = sourceKey(title, origText);
+        var val = map[key];
         if (typeof val === 'string' && val) excerpt.textContent = val;
       }
     }
@@ -121,8 +156,6 @@
 
   function apply(dict) {
     if (!dict) return;
-    // Excerpts must run before strings: they are keyed on the English card
-    // titles, which applyStrings() would translate first.
     applyExcerpts(dict);
     applyStrings(dict);
     // Filters and intro buttons contain child spans/arrows: swap leading text node only
