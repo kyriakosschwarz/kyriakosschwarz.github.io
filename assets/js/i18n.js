@@ -140,14 +140,28 @@
     for (var i = 0; i < LANGS.length; i++) {
       if (LANGS[i].id === id) lang = id;
     }
+    if (save) {
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+    }
+    if (lang === 'en') {
+      // Server-rendered English is the source of truth: restore via reload,
+      // stripping a ?lang= param so it doesn't re-apply after the reload.
+      try {
+        var u = new URL(window.location.href);
+        if (u.searchParams.has('lang')) {
+          u.searchParams.delete('lang');
+          window.location.href = u.href;
+          return;
+        }
+      } catch (e) {}
+      window.location.reload();
+      return;
+    }
     fetchDict(lang).then(function (dict) {
       current = lang;
       apply(dict);
       var sel = document.getElementById('lang-select');
       if (sel && sel.value !== lang) sel.value = lang;
-      if (save) {
-        try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
-      }
     }).catch(function () {
       var sel = document.getElementById('lang-select');
       if (sel) sel.value = current;
@@ -180,7 +194,9 @@
       });
     }
     var lang = initialLang();
+    current = lang;
     if (lang !== 'en') setLang(lang, false);
+    else if (sel) sel.value = 'en';
   }
 
   if (document.readyState === 'loading') {

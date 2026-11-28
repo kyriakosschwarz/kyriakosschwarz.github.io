@@ -244,34 +244,64 @@ body {
   }
 }
 
+// ─── Topbar layout: logo | centered nav | actions ──────────────────────────
+.topbar-inner {
+  justify-content: space-between;
+  position: relative;
+}
+
+.topbar-nav {
+  margin-left: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.topbar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+@media (max-width: 48em) {
+  .topbar-nav {
+    position: static;
+    transform: none;
+  }
+}
+
 // ─── Language selector (topbar, next to theme toggle) ──────────────────────
 .lang-toggle-wrap {
   display: inline-flex;
   align-items: center;
-  margin: 0 0.75rem 0 0;
 
   .lang-select {
     appearance: none;
     -webkit-appearance: none;
     -moz-appearance: none;
     background-color: transparent;
-    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23999999' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
-    background-position: right 0.4rem center;
+    background-position: right 0.55rem center;
     background-size: 0.55rem;
-    border: 1px solid rgba(128, 128, 128, 0.4);
-    border-radius: 6px;
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 999px;
     color: inherit;
     cursor: pointer;
     font-family: inherit;
-    font-size: 0.78rem;
-    letter-spacing: 0.02em;
-    padding: 0.25rem 1.4rem 0.25rem 0.5rem;
-    transition: border-color 0.2s ease;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    line-height: 1;
+    padding: 0.45rem 1.7rem 0.45rem 0.8rem;
+    text-transform: uppercase;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+    vertical-align: middle;
 
     &:hover,
     &:focus-visible {
-      border-color: rgba(128, 128, 128, 0.8);
+      border-color: rgba(128, 128, 128, 0.85);
       outline: none;
     }
 
@@ -282,7 +312,18 @@ body {
     option {
       color: #333;
       background: #fff;
+      text-transform: none;
+      font-weight: 400;
     }
+  }
+}
+
+.dark .lang-select {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23cccccc' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+
+  option {
+    color: #ddd;
+    background: #1e1e1e;
   }
 }
 
