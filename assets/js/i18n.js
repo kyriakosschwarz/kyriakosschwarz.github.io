@@ -10,8 +10,14 @@
   var LANGS = [
     { id: 'en', label: 'EN', iso: 'en' },
     { id: 'de', label: 'DE', iso: 'de' },
+    { id: 'fr', label: 'FR', iso: 'fr' },
+    { id: 'it', label: 'IT', iso: 'it' },
+    { id: 'rm', label: 'RM', iso: 'rm' },
     { id: 'sv', label: 'SV', iso: 'sv' },
-    { id: 'da', label: 'DA', iso: 'da' }
+    { id: 'da', label: 'DA', iso: 'da' },
+    { id: 'no', label: 'NO', iso: 'no' },
+    { id: 'ro', label: 'RO', iso: 'ro' },
+    { id: 'el', label: 'EL', iso: 'el' }
   ];
   var STORAGE_KEY = 'lang';
   var dicts = {};
