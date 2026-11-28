@@ -23,7 +23,13 @@
   var origHtml = new WeakMap();
 
   function norm(s) {
-    return (s || '').replace(/\s+/g, ' ').trim();
+    // Collapse whitespace and unify typographic quotes/apostrophes (kramdown
+    // smart-quotes the rendered markdown, so keys use straight forms).
+    return (s || '')
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/[\u201C\u201D]/g, '"')
+      .replace(/\s+/g, ' ')
+      .trim();
   }
 
   // querySelectorAll that also descends into <template> fragments (the
@@ -112,7 +118,7 @@
       var el = els[i];
       var first = el.firstChild;
       if (!first || first.nodeType !== 3) continue;
-      var key = sourceKey(el, origLead);
+      var key = sourceKey(first, origLead);
       var val = map[key];
       if (typeof val === 'string' && val) first.textContent = val;
     }
