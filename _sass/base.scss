@@ -243,3 +243,57 @@ body {
     display: none !important;
   }
 }
+
+// ─── Language selector (topbar, next to theme toggle) ──────────────────────
+.lang-toggle-wrap {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0.75rem 0 0;
+
+  .lang-select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: transparent;
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.4rem center;
+    background-size: 0.55rem;
+    border: 1px solid rgba(128, 128, 128, 0.4);
+    border-radius: 6px;
+    color: inherit;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.78rem;
+    letter-spacing: 0.02em;
+    padding: 0.25rem 1.4rem 0.25rem 0.5rem;
+    transition: border-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      border-color: rgba(128, 128, 128, 0.8);
+      outline: none;
+    }
+
+    &::-ms-expand {
+      display: none;
+    }
+
+    option {
+      color: #333;
+      background: #fff;
+    }
+  }
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}

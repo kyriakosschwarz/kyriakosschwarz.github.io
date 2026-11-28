@@ -10,6 +10,15 @@
     <nav class="topbar-nav" aria-label="Primary">
       <a class="topbar-link{% if is_cv_page %} is-active{% endif %}" data-nav="cv" href="{{ '/cv/' | relative_url }}"{% if is_cv_page %} aria-current="page"{% endif %}>CV</a>
       <a class="topbar-link{% if is_projects_page %} is-active{% endif %}" data-nav="projects" href="{{ '/projects/' | relative_url }}"{% if is_projects_page %} aria-current="page"{% endif %}>Projects</a>
+      <div class="lang-toggle-wrap no-print">
+        <label class="visually-hidden" for="lang-select">Language</label>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="sv">SV</option>
+          <option value="da">DA</option>
+        </select>
+      </div>
       <div class="theme-toggle-wrap no-print">
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
           <span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>
