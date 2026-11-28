@@ -121,12 +121,14 @@
 
   function apply(dict) {
     if (!dict) return;
+    // Excerpts must run before strings: they are keyed on the English card
+    // titles, which applyStrings() would translate first.
+    applyExcerpts(dict);
     applyStrings(dict);
     // Filters and intro buttons contain child spans/arrows: swap leading text node only
     applyLeadingTextNode('.project-filter', dict.strings || {});
     applyLeadingTextNode('.intro-button', dict.strings || {});
     applyHtml(dict);
-    applyExcerpts(dict);
     applyCount(dict);
     var iso = 'en';
     for (var i = 0; i < LANGS.length; i++) {
