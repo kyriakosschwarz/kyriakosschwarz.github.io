@@ -7,7 +7,7 @@
     "AI & Code for Science": "AI & Κώδικας για την Επιστήμη",
     "I build AI and software for science.": "Φτιάχνω AI και λογισμικό για την επιστήμη.",
     "Find out more about...": "Μάθε περισσότερα για...",
-    "my CV": "το CV μου",
+    "my CV": "το βιογραφικό μου",
     "my projects": "τα έργα μου",
     "About Me": "Σχετικά με εμένα",
     "Experience": "Επαγγελματική εμπειρία",
@@ -43,7 +43,8 @@
     "From Data Warehouse to cloud analytics": "Από το data warehouse στο cloud analytics",
     "Professional company websites": "Επαγγελματικοί εταιρικοί ιστότοποι",
     "Use arrow keys to browse · Enter to open": "Πλοήγηση με τα βέλη · Enter για άνοιγμα",
-    "Hi, I'm Kyriakos.": "Γειά σου, είμαι ο Κυριάκος."
+    "Hi, I'm Kyriakos.": "Γειά σου, είμαι ο Κυριάκος.",
+    "CV": "Βιογραφικό"
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Μετατρέπω επιστημονικά δεδομένα σε μοντέλα, pipelines και λογισμικό που επιταχύνουν την έρευνα, με έμφαση στο <mark>machine learning</mark>, την <mark>επιστημονική μηχανική λογισμικού</mark> και το <mark>data engineering</mark>. Μεγάλο μέρος της δουλειάς μου βρίσκεται στη διασταύρωση της χημείας, της βιολογίας και της ιατρικής, βοηθώντας να φτάσουν καλύτερα φάρμακα στους ασθενείς.",
