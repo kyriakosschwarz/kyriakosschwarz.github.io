@@ -2250,10 +2250,13 @@ mark {
   .hero-identity {
   display: inline-block;
   max-width: 100%;
+}
+
+.header-container .hero-identity {
   text-align: center;
 }
 
-.hero-socials {
+.header-container .hero-socials {
   justify-content: center;
 }
 
