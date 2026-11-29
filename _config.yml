@@ -88,7 +88,7 @@ content:
             icon: fas fa-graduation-cap
             url: https://chemrxiv.org/doi/full/10.26434/chemrxiv.15002055/v2
         description: |
-          I worked on the <mark>Database of Unified Chemical Knowledge (DUCK)</mark> project, transforming 15 years of Roche Electronic Lab Notebook (ELN) data into a robust engine for chemical AI. By incorporating synthetic failures (negative data) alongside successes, we reduced bias in Machine Learning models and improved the reliability of chemical yield predictions. The analysis mapped the industrial repertoire: four reaction superclasses, led by C-N and C-C bond formations, account for more than two thirds of all recorded single-batch reactions, and a decade-long rise in molecular complexity has plateaued since 2020.
+          I worked on the <mark>Database of Unified Chemical Knowledge (DUCK)</mark> project, transforming 15 years of Roche Electronic Lab Notebook (ELN) data into a robust engine for chemical AI. The raw notebooks were analysis-hostile: wrong labels, invalid SMILES, invalid reactions, missing reagents and inconsistencies, and deciding how to handle them was half the challenge. By incorporating synthetic failures (negative data) alongside successes, we reduced bias in Machine Learning models and improved the reliability of chemical yield predictions. The analysis mapped the industrial repertoire: four reaction superclasses, led by C-N and C-C bond formations, account for more than two thirds of all recorded single-batch reactions, and a decade-long rise in molecular complexity has plateaued since 2020.
 
           ![DUCK Sunburst Plot](/images/duck_sunburst.webp "Industrial reaction classes")
       - layout: left
@@ -348,13 +348,13 @@ content:
         sub_title: Postdoctoral Researcher - AI for Drug Discovery
         caption: "February 2025 - Present\nBasel, Switzerland"
         description: |
-          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: curation of 15+ years of Roche ELN reaction data (including failed reactions), an ML-guided compound selection tool, and a curated building-block set, turning raw lab data into analysis-ready datasets and decision-support tools for project teams.
+          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: curation of 15+ years of Roche ELN reaction data (including failed reactions), a curated building-block set, and an ML-guided compound selection tool shaped by requirements and feedback from medchemists through PoC and beta releases. The tool replaced a fragmented, multi-tool process with one reproducible end-to-end workflow, is used in 10+ medchem projects, and cuts compound-selection analysis from hours to under an hour.
       - layout: left
         title: Luzerner Kantonalbank AG
         sub_title: Machine Learning Scientist
         caption: "February 2023 - December 2024\nLuzern, Switzerland"
         description: |
-          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and co-drove the migration from the on-premise Oracle data warehouse to Databricks, enabling the team to develop modern data pipelines and scalable ML applications.
+          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and co-drove the migration from the on-premise Oracle data warehouse to Databricks, managing regulatory, security and data-residency constraints, legacy know-how and an unfamiliar technology stack, enabling the team to develop modern data pipelines and scalable ML applications.
       - layout: left
         title: University of Zurich
         sub_title: Machine Learning Scientist / Medical Researcher
@@ -391,17 +391,17 @@ content:
     order: 3
     layout: text
     content: |
-      **Machine Learning:** PyTorch · scikit-learn · Graph Neural Networks · Transformers/NLP · Explainable AI · Model Validation
+      **Machine Learning:** PyTorch · scikit-learn · Graph Neural Networks · Transformers/NLP · Explainable AI · Model Validation · MLOps
 
-      **Software Engineering:** Python · R · Java · JavaScript · Git · Docker · Jenkins/CI-CD · Linux/Bash · Slurm (HPC)
+      **Software Engineering:** Python · R · Java · JavaScript · Git · Docker · Jenkins/CI-CD · Linux/Bash · Slurm (HPC) · Testing & Code Review
 
-      **Data Engineering & Cloud:** Azure Databricks · Apache Spark · dbt · SQL · Snakemake · ETL/ELT · Data Quality
+      **Data Engineering & Cloud:** Azure Databricks · Apache Spark · dbt · SQL · Snakemake · ETL/ELT · Data Quality · FAIR Principles
 
-      **Data Science:** pandas · NumPy · SciPy · statsmodels · RapidsAI
+      **Data Science & Advanced Analytics:** pandas · NumPy · SciPy · statsmodels · RapidsAI · Statistical Modeling
 
-      **Scientific Domains:** Cheminformatics (RDKit, reaction data & pipelines, compound enumeration & selection) · Bioinformatics (genomics, RNA analysis, UK Biobank)
+      **Scientific Domains:** Cheminformatics (RDKit, reaction data & pipelines, compound enumeration & selection) · Bioinformatics (genomics, RNA analysis, UK Biobank) · R&D
 
-      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling
+      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling · Stakeholder Engagement · Cross-functional Collaboration
   - title: Certifications
     order: 4
     layout: text
