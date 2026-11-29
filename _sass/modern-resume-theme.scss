@@ -2250,6 +2250,11 @@ mark {
   .hero-identity {
   display: inline-block;
   max-width: 100%;
+  text-align: center;
+}
+
+.hero-socials {
+  justify-content: center;
 }
 
 .header-left h1 {
