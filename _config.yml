@@ -58,7 +58,7 @@ about_terminal_lines:
   - "I build AI and software for science."
 
 cv_content: |
-  I turn scientific data into models, pipelines, and software that accelerate research, focusing on <mark>machine learning</mark>, <mark>scientific software engineering</mark>, and <mark>data engineering</mark>. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.
+  I turn scientific data into models, pipelines, and software that accelerate research. Working at the intersection of chemistry, biology, and medicine, I build <mark>reproducible machine-learning</mark> and <mark>data solutions</mark> for drug discovery and other R&D applications.
 
   I hold a Ph.D. in <mark>Medical Artificial Intelligence</mark> from the <a href="https://www.uzh.ch/en.html">University of Zurich</a>, affiliated with the <a href="https://www.usz.ch/en/">University Hospital Zurich</a> and the <a href="https://ai.ethz.ch/">ETH AI Center</a>. I am currently a Postdoctoral Researcher with <a href="https://bsse.ethz.ch/">ETH Zurich (BSSE)</a> and <a href="https://www.roche.com/innovation/structure/rnd-locations/pharma-basel">Roche in Basel</a>.
 #  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
@@ -348,7 +348,7 @@ content:
         sub_title: Postdoctoral Researcher - AI for Drug Discovery
         caption: "February 2025 - Present\nBasel, Switzerland"
         description: |
-          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: partnered with them to define data-quality requirements and curate 15+ years of Roche ELN reaction records (including failed reactions) into an atom-mapped, reaction-class-annotated <mark>scientific data asset</mark> that improves downstream ML readiness. An ML-guided compound selection tool and a curated building-block set, shaped by medchemist feedback through PoC and beta releases, replaced a fragmented, multi-tool process with one reproducible end-to-end workflow; used in 10+ medchem projects, they cut compound-selection analysis from hours to under an hour.
+          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: partnered with them to define data-quality requirements and curate 15+ years of Roche ELN reaction records (including failed reactions) into an atom-mapped, reaction-class-annotated <mark>scientific data asset</mark> that improves downstream ML readiness. An ML-guided tool for compound selection and library design, and a curated building-block set, shaped by medchemist feedback through PoC and beta releases, replaced a fragmented, multi-tool process with one reproducible end-to-end workflow; used in 10+ medchem projects, they cut compound-selection analysis from hours to under an hour.
       - layout: left
         title: Luzerner Kantonalbank AG
         sub_title: Machine Learning Scientist
@@ -401,7 +401,7 @@ content:
 
       **Scientific Domains:** Cheminformatics (RDKit, reaction data & pipelines, atom mapping & reaction classification, compound enumeration & selection) · Bioinformatics (genomics, RNA analysis, UK Biobank) · R&D
 
-      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling · Stakeholder Engagement · Cross-functional Collaboration · Reproducible Research Workflows
+      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling · Stakeholder Engagement · Cross-functional Collaboration · Reproducible Research Workflows · Translating scientific requirements into data products
   - title: Certifications
     order: 4
     layout: text
