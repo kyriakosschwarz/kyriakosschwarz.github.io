@@ -1889,9 +1889,9 @@ a:focus {
   border: 0;
   color: var(--muted);
   display: inline-flex;
-  height: 30px;
+  height: 40px;
   justify-content: center;
-  width: 30px;
+  width: 40px;
 }
 
 .hero-socials a.button--sacnite::before {
@@ -1901,7 +1901,7 @@ a:focus {
 .hero-socials i {
   color: inherit;
   display: block;
-  font-size: 18px;
+  font-size: 24px;
   line-height: 1;
   padding: 0;
 }
@@ -1909,10 +1909,10 @@ a:focus {
 .knight-icon {
   background-color: currentColor;
   display: block;
-  height: 18px;
+  height: 24px;
   -webkit-mask: url("/images/knight.png") center / contain no-repeat;
   mask: url("/images/knight.png") center / contain no-repeat;
-  width: 18px;
+  width: 24px;
 }
 
 .hero-socials a.button--sacnite:hover,

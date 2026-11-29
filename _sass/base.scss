@@ -243,3 +243,15 @@ body {
     display: none !important;
   }
 }
+
+// ─── Languages panel: align level chips (C2/A2) in one column ──────────────
+#panel-languages .col-md-12 li {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+#panel-languages .col-md-12 mark {
+  min-width: 2.6rem;
+  text-align: center;
+}

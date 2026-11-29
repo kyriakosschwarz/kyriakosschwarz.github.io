@@ -28,6 +28,10 @@
     }
   }
 
+  function systemTheme() {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  }
+
   function applyTheme(theme) {
     var isDark = theme !== "light";
     body.classList.toggle("dark", isDark);
@@ -42,7 +46,17 @@
     }
   }
 
-  applyTheme(storedTheme() === "light" ? "light" : "dark");
+  applyTheme(storedTheme() || systemTheme());
+
+  // Follow live system theme changes until the user picks a theme manually
+  if (window.matchMedia) {
+    var media = window.matchMedia("(prefers-color-scheme: light)");
+    var onSystemChange = function (e) {
+      if (!storedTheme()) applyTheme(e.matches ? "light" : "dark");
+    };
+    if (media.addEventListener) media.addEventListener("change", onSystemChange);
+    else if (media.addListener) media.addListener(onSystemChange);
+  }
 
   if (toggle) {
     toggle.addEventListener("click", function () {
