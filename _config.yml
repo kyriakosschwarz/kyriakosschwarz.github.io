@@ -354,7 +354,7 @@ content:
         sub_title: Machine Learning Scientist
         caption: "February 2023 - December 2024\nLuzern, Switzerland"
         description: |
-          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and co-led the migration from the on-premise Oracle data warehouse to Databricks, managing regulatory, security and data-residency constraints, legacy know-how and an unfamiliar technology stack, enabling the team to develop modern data pipelines and scalable ML applications.
+          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and, as a core member of the data team, contributed to the migration from the on-premise Oracle data warehouse to Databricks, managing regulatory, security and data-residency constraints, legacy know-how and an unfamiliar technology stack, enabling the team to develop modern data pipelines and scalable ML applications.
       - layout: left
         title: University of Zurich
         sub_title: Machine Learning Scientist / Medical Researcher
