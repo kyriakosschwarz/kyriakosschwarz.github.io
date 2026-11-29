@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Projets",
     "AI & Code for Science": "IA & Code pour la science",
-    "Hej, I'm Kyriakos.": "Hej, je suis Kyriakos.",
     "I build AI and software for science.": "Je construis des IA et des logiciels pour la science.",
     "Find out more about...": "En savoir plus sur...",
     "my CV": "mon CV",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & analyse de Big Data",
     "Web Development": "Développement web",
     "Computer Vision & Graphics": "Vision par ordinateur & graphisme",
-    "Drug prescription clusters in the UK Biobank": "Groupes de prescription de médicaments dans la UK Biobank",
     "Long non-coding RNA structure estimation": "Estimation de la structure des ARN longs non codants",
     "EM algorithm for genomic methylation profiles": "Algorithme EM pour les profils de méthylation génomique",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Effets de la tubuline-tyrosine ligase sur l'alpha-tubuline",
     "From Data Warehouse to cloud analytics": "Du data warehouse à l'analytique cloud",
     "Professional company websites": "Sites web d'entreprise professionnels",
-    "Use arrow keys to browse · Enter to open": "Naviguez avec les flèches · Entrée pour ouvrir"
+    "Use arrow keys to browse · Enter to open": "Naviguez avec les flèches · Entrée pour ouvrir",
+    "Hi, I'm Kyriakos.": "Salut, je suis Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Je transforme les données scientifiques en modèles, pipelines et logiciels qui accélèrent la recherche, en me concentrant sur le <mark>machine learning</mark>, l'<mark>ingénierie logicielle scientifique</mark> et le <mark>data engineering</mark>. Une grande partie de mon travail se situe à l'interface de la chimie, de la biologie et de la médecine, contribuant à offrir de meilleurs médicaments aux patients.",

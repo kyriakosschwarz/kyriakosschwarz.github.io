@@ -49,12 +49,12 @@ googlescholar_username: KTWPFIEAAAAJ
 #about_title: About
 about_profile_image: images/Ibwwnh8n_400x400.jpg
 about_content: | # this will include new lines to allow paragraphs
-  Hej, I'm Kyriakos.
+  Hi, I'm Kyriakos.
 
   I build AI and software for science.
 
 about_terminal_lines:
-  - "Hej, I'm Kyriakos."
+  - "Hi, I'm Kyriakos."
   - "I build AI and software for science."
 
 cv_content: |

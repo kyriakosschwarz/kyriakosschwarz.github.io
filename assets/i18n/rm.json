@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Projects",
     "AI & Code for Science": "IA & Code per la scienza",
-    "Hej, I'm Kyriakos.": "Hej, jau sun Kyriakos.",
     "I build AI and software for science.": "Jau fac IA e software per la scienza.",
     "Find out more about...": "Pli davart...",
     "my CV": "mes CV",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & analisa da Big Data",
     "Web Development": "Svilup web",
     "Computer Vision & Graphics": "Computer vision & grafica",
-    "Drug prescription clusters in the UK Biobank": "Clusters da prescripziun da meds en la UK Biobank",
     "Long non-coding RNA structure estimation": "Stima da la structura da RNAs lungs betg codants",
     "EM algorithm for genomic methylation profiles": "Algoritmus EM per profils da metillaziun genomica",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Effects da la tubulin-tirosin ligasa sin l'alpha-tubulin",
     "From Data Warehouse to cloud analytics": "Dal data warehouse a la cloud analytics",
     "Professional company websites": "Websites d'interpresa professionalas",
-    "Use arrow keys to browse · Enter to open": "Chavazzins da curs per navigar · Enter per avrir"
+    "Use arrow keys to browse · Enter to open": "Chavazzins da curs per navigar · Enter per avrir",
+    "Hi, I'm Kyriakos.": "Allegra, jau sun Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Jau transfurmesch dati scientifics en models, pipelines e software che accelereschan la retschertga, cun focus sin <mark>machine learning</mark>, <mark>svilup da software scientific</mark> e <mark>data engineering</mark>. Gronda part da mia lavur sa chatta a la cruschada da chemia, biologia e medischina, per purtar megliers meds als pazients.",

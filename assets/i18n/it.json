@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Progetti",
     "AI & Code for Science": "IA & Code per la scienza",
-    "Hej, I'm Kyriakos.": "Hej, sono Kyriakos.",
     "I build AI and software for science.": "Costruisco IA e software per la scienza.",
     "Find out more about...": "Scopri di più su...",
     "my CV": "il mio CV",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & analisi dei Big Data",
     "Web Development": "Sviluppo web",
     "Computer Vision & Graphics": "Computer vision & grafica",
-    "Drug prescription clusters in the UK Biobank": "Cluster di prescrizioni farmacologiche nella UK Biobank",
     "Long non-coding RNA structure estimation": "Stima della struttura di RNA lunghi non codificanti",
     "EM algorithm for genomic methylation profiles": "Algoritmo EM per profili di metilazione genomica",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Effetti della tubulina-tirosina ligasi sull'alfa-tubulina",
     "From Data Warehouse to cloud analytics": "Dal data warehouse alla cloud analytics",
     "Professional company websites": "Siti web aziendali professionali",
-    "Use arrow keys to browse · Enter to open": "Naviga con le frecce · Invio per aprire"
+    "Use arrow keys to browse · Enter to open": "Naviga con le frecce · Invio per aprire",
+    "Hi, I'm Kyriakos.": "Ciao, sono Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Trasformo i dati scientifici in modelli, pipeline e software che accelerano la ricerca, con focus su <mark>machine learning</mark>, <mark>ingegneria del software scientifico</mark> e <mark>data engineering</mark>. Gran parte del mio lavoro si trova all'intersezione tra chimica, biologia e medicina, per portare farmaci migliori ai pazienti.",

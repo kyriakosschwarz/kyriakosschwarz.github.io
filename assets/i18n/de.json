@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Projekte",
     "AI & Code for Science": "KI & Code für die Wissenschaft",
-    "Hej, I'm Kyriakos.": "Hej, ich bin Kyriakos.",
     "I build AI and software for science.": "Ich baue KI und Software für die Wissenschaft.",
     "Find out more about...": "Erfahre mehr über...",
     "my CV": "meinen CV",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & Big-Data-Analytics",
     "Web Development": "Webentwicklung",
     "Computer Vision & Graphics": "Computer Vision & Grafik",
-    "Drug prescription clusters in the UK Biobank": "Verschreibungscluster in der UK Biobank",
     "Long non-coding RNA structure estimation": "Strukturabschätzung langer nicht-kodierender RNAs",
     "EM algorithm for genomic methylation profiles": "EM-Algorithmus für genomische Methylierungsprofile",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Auswirkungen der Tubulin-Tyrosin-Ligase auf α-Tubulin",
     "From Data Warehouse to cloud analytics": "Vom Data Warehouse zu Cloud-Analytics",
     "Professional company websites": "Professionelle Firmenwebsites",
-    "Use arrow keys to browse · Enter to open": "Mit den Pfeiltasten blättern · Enter zum Öffnen"
+    "Use arrow keys to browse · Enter to open": "Mit den Pfeiltasten blättern · Enter zum Öffnen",
+    "Hi, I'm Kyriakos.": "Hallo, ich bin Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Ich verwandle wissenschaftliche Daten in Modelle, Pipelines und Software, die die Forschung beschleunigen, mit Fokus auf <mark>Machine Learning</mark>, <mark>Scientific Software Engineering</mark> und <mark>Data Engineering</mark>. Ein Großteil meiner Arbeit liegt an der Schnittstelle von Chemie, Biologie und Medizin und hilft, bessere Medikamente zu den Patienten zu bringen.",

@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Έργα",
     "AI & Code for Science": "AI & Κώδικας για την Επιστήμη",
-    "Hej, I'm Kyriakos.": "Hej, είμαι ο Κυριάκος.",
     "I build AI and software for science.": "Φτιάχνω AI και λογισμικό για την επιστήμη.",
     "Find out more about...": "Μάθε περισσότερα για...",
     "my CV": "το CV μου",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & Ανάλυση Big Data",
     "Web Development": "Ανάπτυξη Web",
     "Computer Vision & Graphics": "Όραση Υπολογιστή & Γραφικά",
-    "Drug prescription clusters in the UK Biobank": "Ομάδες συνταγογράφησης φαρμάκων στη UK Biobank",
     "Long non-coding RNA structure estimation": "Εκτίμηση δομής μεγάλων μη κωδικών RNA",
     "EM algorithm for genomic methylation profiles": "Αλγόριθμος EM για προφίλ μεθυλίωσης γονιδιώματος",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Επιδράσεις της τουβουλίνη-τυροσίνης λιγάσης στην άλφα-τουβουλίνη",
     "From Data Warehouse to cloud analytics": "Από το data warehouse στο cloud analytics",
     "Professional company websites": "Επαγγελματικοί εταιρικοί ιστότοποι",
-    "Use arrow keys to browse · Enter to open": "Πλοήγηση με τα βέλη · Enter για άνοιγμα"
+    "Use arrow keys to browse · Enter to open": "Πλοήγηση με τα βέλη · Enter για άνοιγμα",
+    "Hi, I'm Kyriakos.": "Γειά σου, είμαι ο Κυριάκος."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Μετατρέπω επιστημονικά δεδομένα σε μοντέλα, pipelines και λογισμικό που επιταχύνουν την έρευνα, με έμφαση στο <mark>machine learning</mark>, την <mark>επιστημονική μηχανική λογισμικού</mark> και το <mark>data engineering</mark>. Μεγάλο μέρος της δουλειάς μου βρίσκεται στη διασταύρωση της χημείας, της βιολογίας και της ιατρικής, βοηθώντας να φτάσουν καλύτερα φάρμακα στους ασθενείς.",

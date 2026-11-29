@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Projekt",
     "AI & Code for Science": "AI & Kod för vetenskapen",
-    "Hej, I'm Kyriakos.": "Hej, jag är Kyriakos.",
     "I build AI and software for science.": "Jag bygger AI och mjukvara för vetenskapen.",
     "Find out more about...": "Ta reda på mer om...",
     "my CV": "mitt CV",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & big data-analys",
     "Web Development": "Webbutveckling",
     "Computer Vision & Graphics": "Datorseende & grafik",
-    "Drug prescription clusters in the UK Biobank": "Läkemedelsförskrivningskluster i UK Biobank",
     "Long non-coding RNA structure estimation": "Uppskattning av långa icke-kodande RNA-strukturer",
     "EM algorithm for genomic methylation profiles": "EM-algoritm för genomiska metyleringsprofiler",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Effekter av tubulin-tyrosin-ligas på alfa-tubulin",
     "From Data Warehouse to cloud analytics": "Från data warehouse till molnanalys",
     "Professional company websites": "Professionella företagswebbplatser",
-    "Use arrow keys to browse · Enter to open": "Bläddra med piltangenterna · Enter för att öppna"
+    "Use arrow keys to browse · Enter to open": "Bläddra med piltangenterna · Enter för att öppna",
+    "Hi, I'm Kyriakos.": "Hej, jag är Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Jag omvandlar vetenskaplig data till modeller, pipelines och mjukvara som accelererar forskningen, med fokus på <mark>maskininlärning</mark>, <mark>vetenskaplig mjukvaruteknik</mark> och <mark>data engineering</mark>. Mycket av mitt arbete ligger i skärningspunkten mellan kemi, biologi och medicin och hjälper till att ge patienter bättre läkemedel.",

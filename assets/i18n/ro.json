@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Proiecte",
     "AI & Code for Science": "IA & Cod pentru știință",
-    "Hej, I'm Kyriakos.": "Hej, sunt Kyriakos.",
     "I build AI and software for science.": "Construiesc IA și software pentru știință.",
     "Find out more about...": "Află mai multe despre...",
     "my CV": "CV-ul meu",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Cloud & analiza big data",
     "Web Development": "Dezvoltare web",
     "Computer Vision & Graphics": "Viziune computerizată & grafică",
-    "Drug prescription clusters in the UK Biobank": "Clustere de prescriere de medicamente în UK Biobank",
     "Long non-coding RNA structure estimation": "Estimarea structurii ARN-urilor lungi necodante",
     "EM algorithm for genomic methylation profiles": "Algoritm EM pentru profiluri de metilare genomică",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Efectele tubulin-tirozin-ligazei asupra alfa-tubulinei",
     "From Data Warehouse to cloud analytics": "De la data warehouse la analitică în cloud",
     "Professional company websites": "Site-uri web profesionale de companie",
-    "Use arrow keys to browse · Enter to open": "Folosește tastele săgeți pentru navigare · Enter pentru a deschide"
+    "Use arrow keys to browse · Enter to open": "Folosește tastele săgeți pentru navigare · Enter pentru a deschide",
+    "Hi, I'm Kyriakos.": "Bună, sunt Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Transform datele științifice în modele, pipeline-uri și software care accelerează cercetarea, cu accent pe <mark>machine learning</mark>, <mark>ingineria software-ului științific</mark> și <mark>data engineering</mark>. O mare parte din munca mea se află la intersecția dintre chimie, biologie și medicină, contribuind la aducerea de medicamente mai bune către pacienți.",

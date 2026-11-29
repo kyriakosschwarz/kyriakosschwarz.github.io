@@ -5,7 +5,6 @@
   "strings": {
     "Projects": "Prosjekter",
     "AI & Code for Science": "KI & Kode for vitenskap",
-    "Hej, I'm Kyriakos.": "Hei, jeg er Kyriakos.",
     "I build AI and software for science.": "Jeg bygger KI og programvare for vitenskapen.",
     "Find out more about...": "Finn ut mer om...",
     "my CV": "CV-en min",
@@ -38,13 +37,13 @@
     "Cloud & Big Data Analytics": "Sky & big data-analyse",
     "Web Development": "Webutvikling",
     "Computer Vision & Graphics": "Datasyn & grafikk",
-    "Drug prescription clusters in the UK Biobank": "Legemiddelforskrivningsklynger i UK Biobank",
     "Long non-coding RNA structure estimation": "Estimering av lang ikke-kodende RNA-struktur",
     "EM algorithm for genomic methylation profiles": "EM-algoritme for genomiske metyleringsprofiler",
     "Effects of tubulin-tyrosine ligase on alpha-tubulin": "Effekter av tubulin-tyrosin-ligase på alfa-tubulin",
     "From Data Warehouse to cloud analytics": "Fra data warehouse til skyanalyse",
     "Professional company websites": "Profesjonelle bedriftsnettsteder",
-    "Use arrow keys to browse · Enter to open": "Bruk piltastene for å bla · Enter for å åpne"
+    "Use arrow keys to browse · Enter to open": "Bruk piltastene for å bla · Enter for å åpne",
+    "Hi, I'm Kyriakos.": "Hei, jeg er Kyriakos."
   },
   "html": {
     "I turn scientific data into models, pipelines, and software that accelerate research, focusing on machine learning, scientific software engineering, and data engineering. Much of my work sits at the intersection of chemistry, biology, and medicine, helping bring better medicines to patients.": "Jeg gjør vitenskapelige data til modeller, pipelines og programvare som akselererer forskningen, med fokus på <mark>maskinlæring</mark>, <mark>vitenskapelig programvareutvikling</mark> og <mark>data engineering</mark>. Mye av arbeidet mitt ligger i skjæringspunktet mellom kjemi, biologi og medisin, og hjelper til med å gi pasienter bedre legemidler.",
