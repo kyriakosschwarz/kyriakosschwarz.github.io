@@ -348,7 +348,7 @@ content:
         sub_title: Postdoctoral Researcher - AI for Drug Discovery
         caption: "February 2025 - Present\nBasel, Switzerland"
         description: |
-          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: partnered with them to define data-quality requirements and curate 15+ years of Roche ELN reaction records (including failed reactions) into an atom-mapped, reaction-class-annotated <mark>scientific data asset</mark> that improves downstream ML readiness. An ML-guided tool for compound selection and library design, and a curated building-block set, shaped by medchemist feedback through PoC and beta releases, replaced a fragmented, multi-tool process with one reproducible end-to-end workflow; used in 10+ medchem projects, they cut compound-selection analysis from hours to under an hour.
+          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: partnered with them to define data-quality requirements and curate 15+ years of Roche ELN reaction records (including failed reactions) into an atom-mapped, reaction-class-annotated <mark>scientific data asset</mark> that improves downstream ML readiness. An ML-guided tool for compound selection and library design, and a curated building-block set, shaped by medchemist feedback through PoC and beta releases, replaced a fragmented, multi-tool process with one reproducible end-to-end workflow; used in 10+ medchem projects, they cut compound-selection analysis from hours to minutes.
       - layout: left
         title: Luzerner Kantonalbank AG
         sub_title: Machine Learning Scientist
