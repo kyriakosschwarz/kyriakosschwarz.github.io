@@ -372,7 +372,7 @@
   flex-direction: column;
   gap: .35rem;
   position: sticky;
-  top: 6rem;
+  top: var(--topbar-h, 6rem);
 }
 
 .cv-tab {
@@ -854,7 +854,7 @@
     overflow-x: auto;
     padding: .5rem 20px;
     position: sticky;
-    top: 4.4rem;
+    top: var(--topbar-h, 4.4rem);
     z-index: 6;
   }
 

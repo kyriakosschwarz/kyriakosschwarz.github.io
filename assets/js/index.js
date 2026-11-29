@@ -4,6 +4,22 @@
   var toggle = document.getElementById("theme-toggle");
   var label = document.getElementById("theme-toggle-label");
 
+  // Keep the sticky offsets (cv tab bar) in sync with the actual topbar
+  // height - it varies with viewport, language and label wrapping.
+  (function () {
+    var bar = document.querySelector(".topbar");
+    if (!bar) return;
+    var apply = function () {
+      document.documentElement.style.setProperty("--topbar-h", bar.offsetHeight + "px");
+    };
+    apply();
+    if (window.ResizeObserver) {
+      new ResizeObserver(apply).observe(bar);
+    }
+    window.addEventListener("resize", apply);
+    window.addEventListener("load", apply);
+  })();
+
   function storedTheme() {
     try {
       return localStorage.getItem(storageKey);
