@@ -348,13 +348,13 @@ content:
         sub_title: Postdoctoral Researcher - AI for Drug Discovery
         caption: "February 2025 - Present\nBasel, Switzerland"
         description: |
-          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: curation of 15+ years of Roche ELN reaction data (including failed reactions), a curated building-block set, and an ML-guided compound selection tool shaped by requirements and feedback from medchemists through PoC and beta releases. The tool replaced a fragmented, multi-tool process with one reproducible end-to-end workflow, is used in 10+ medchem projects, and cuts compound-selection analysis from hours to under an hour.
+          Develop <mark>machine learning</mark> and cheminformatics approaches with medicinal chemistry and CADD teams: partnered with them to define data-quality requirements and curate 15+ years of Roche ELN reaction records (including failed reactions) into an atom-mapped, reaction-class-annotated <mark>scientific data asset</mark> that improves downstream ML readiness. An ML-guided compound selection tool and a curated building-block set, shaped by medchemist feedback through PoC and beta releases, replaced a fragmented, multi-tool process with one reproducible end-to-end workflow; used in 10+ medchem projects, they cut compound-selection analysis from hours to under an hour.
       - layout: left
         title: Luzerner Kantonalbank AG
         sub_title: Machine Learning Scientist
         caption: "February 2023 - December 2024\nLuzern, Switzerland"
         description: |
-          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and, as a core member of the data team, contributed to the migration from the on-premise Oracle data warehouse to Databricks, managing regulatory, security and data-residency constraints, legacy know-how and an unfamiliar technology stack, enabling the team to develop modern data pipelines and scalable ML applications.
+          Built and operated production <mark>ML models</mark> and ETL/ELT pipelines on <mark>Azure Databricks</mark> (Spark, dbt, SQL), and, as a core member of the data team, contributed to the migration from the on-premise Oracle data warehouse to Databricks, managing regulatory, security and data-residency constraints, legacy know-how and an unfamiliar technology stack, enabling the team to develop modern data pipelines and scalable ML applications, applying software engineering and MLOps practices throughout to deliver reliable and reproducible data products.
       - layout: left
         title: University of Zurich
         sub_title: Machine Learning Scientist / Medical Researcher
@@ -395,13 +395,13 @@ content:
 
       **Software Engineering:** Python · R · Java · JavaScript · Git · Docker · Jenkins/CI-CD · Linux/Bash · Slurm (HPC) · Testing & Code Review
 
-      **Data Engineering & Cloud:** Azure Databricks · Apache Spark · dbt · SQL · Snakemake · ETL/ELT · Data Quality · FAIR Principles
+      **Data Engineering & Cloud:** Azure Databricks · Apache Spark · dbt · SQL · Snakemake · ETL/ELT · Data Quality · Data Harmonisation · FAIR Principles
 
       **Data Science & Advanced Analytics:** pandas · NumPy · SciPy · statsmodels · RapidsAI · Statistical Modeling
 
-      **Scientific Domains:** Cheminformatics (RDKit, reaction data & pipelines, compound enumeration & selection) · Bioinformatics (genomics, RNA analysis, UK Biobank) · R&D
+      **Scientific Domains:** Cheminformatics (RDKit, reaction data & pipelines, atom mapping & reaction classification, compound enumeration & selection) · Bioinformatics (genomics, RNA analysis, UK Biobank) · R&D
 
-      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling · Stakeholder Engagement · Cross-functional Collaboration
+      **Ways of Working:** Agile/Scrum · Jira · GitHub/GitLab · Scientist-facing tooling · Stakeholder Engagement · Cross-functional Collaboration · Reproducible Research Workflows
   - title: Certifications
     order: 4
     layout: text
