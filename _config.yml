@@ -360,7 +360,7 @@ content:
         sub_title: Machine Learning Scientist / Medical Researcher
         caption: "April 2019 - January 2023\nZurich, Switzerland"
         description: |
-          Developed explainable deep learning for pharmacotherapy: <mark>AttentionDDI</mark>, a <mark>PyTorch</mark> Transformer for drug–drug interaction prediction (BMC Bioinformatics, 2021), and DDoS, a graph neural network for drug-synergy prediction. Analyzed <mark>UK Biobank</mark> data from ~500,000 participants to study drug-prescription clusters and drug–disease relationships. Resulted in three first-author publications.
+          Published <mark>three first-author research papers</mark>: <mark>AttentionDDI</mark>, a <mark>PyTorch</mark>-based Transformer model for predicting and explaining drug–drug interactions and adverse effects (BMC Bioinformatics, 2021); DDoS, a Graph Neural Network leveraging RDKit molecular representations to predict drug synergies; and a study using <mark>UK Biobank</mark> data. Conducted large-scale biomedical data analysis using UK Biobank data from approximately 500,000 participants, investigating associations between polypharmacy patterns, patient outcomes, and drug–disease relationships.
       - layout: left
         title: fastforward websolutions
         sub_title: Software Engineer
