@@ -9,9 +9,9 @@
 
   <script>
     try {
-      var storedTheme = localStorage.getItem('theme');
+      var themeOverride = sessionStorage.getItem('theme-override');
       var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-      if (storedTheme === 'light' || (storedTheme !== 'dark' && prefersLight)) {
+      if (themeOverride === 'light' || (themeOverride !== 'dark' && prefersLight)) {
         document.body.classList.remove('dark');
       }
     } catch (e) {}

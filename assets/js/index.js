@@ -21,8 +21,10 @@
   })();
 
   function storedTheme() {
+    // Manual toggle = override for the current visit only; every new visit
+    // auto-detects the browser's prefers-color-scheme.
     try {
-      return localStorage.getItem(storageKey);
+      return sessionStorage.getItem(storageKey);
     } catch (e) {
       return null;
     }
@@ -31,6 +33,12 @@
   function systemTheme() {
     return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
   }
+
+  // Migrate away from the old permanent localStorage choice, which blocked
+  // auto-detection for returning visitors.
+  try {
+    localStorage.removeItem(storageKey);
+  } catch (e) {}
 
   function applyTheme(theme) {
     var isDark = theme !== "light";
@@ -63,7 +71,7 @@
       var next = body.classList.contains("dark") ? "light" : "dark";
 
       try {
-        localStorage.setItem(storageKey, next);
+        sessionStorage.setItem(storageKey, next);
       } catch (e) {}
 
       applyTheme(next);
