@@ -245,10 +245,12 @@ body {
 }
 
 // ─── Languages panel: align level chips (C2/A2) in one column ──────────────
+// ─── Languages panel: language name + level chip side by side ──────────────
 #panel-languages .col-md-12 li {
   align-items: center;
   display: flex;
-  justify-content: space-between;
+  gap: .75rem;
+  justify-content: flex-start;
 }
 
 #panel-languages .col-md-12 mark {
